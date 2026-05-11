@@ -12,10 +12,17 @@
     <button id ="btn2">Change Color </button>
 
     <script>
-        const paragraph = document.getElementById("para1");
-        const btn1 = document.getElementBYId("btn1");
-        const btn2 = document.getElementBYId("btn2");
+        const paragraph = document.getElementById('para1');
+        const btn1 = document.querySelector('#btn1');
+        const btn2 = document.querySelector('#btn2');
+        
 
+        btn1.addEventListener('click',() => {
+        alert("Button 1 was triggered.");
+        });
+        btn2.addEventListener('dblclick',() => {
+            paragraph.style.color = "red";
+        });
     </script>
 </body>
 </html>
